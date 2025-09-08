@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Perfil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Meu Perfil</h1>
+        <nav>
+            <a href="#">Página Inicial</a>
+            <a href="#">Meus Pedidos</a>
+            <a href="#">Sair</a>
+        </nav>
+    </header>
+
+    <main class="profile-container">
+        <section class="profile-card">
+            <h2>Informações da Conta</h2>
+            <p><strong>E-mail:</strong> <span id="user-email">usuario@exemplo.com</span></p>
+            <p><strong>Senha:</strong> ************ <a href="#" id="change-password-link">(Alterar Senha)</a></p>
+            <button class="edit-button">Editar E-mail</button>
+        </section>
+
+        <section class="profile-card">
+            <h2>Meus Gastos</h2>
+            <p><strong>Total Gasto:</strong> R$ <span id="total-spent">450,75</span></p>
+            <h3>Histórico de Transações Recentes:</h3>
+            <ul id="transaction-history">
+                <li>Compra #12345 - R$ 150,00 (20/05/2025)</li>
+                <li>Compra #12344 - R$ 75,50 (18/05/2025)</li>
+                <li>Compra #12343 - R$ 225,25 (15/05/2025)</li>
+            </ul>
+            <a href="#">Ver Histórico Completo</a>
+        </section>
+
+        </main>
+
+    <footer>
+        <p>&copy; 2025 Seu Site. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
